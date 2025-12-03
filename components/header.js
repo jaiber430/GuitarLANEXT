@@ -18,7 +18,7 @@ export default function Header() {
                 <Link href={'/'}>
                     {/* Importar tipo svg */}
                     <Image
-                        src='/img/logo.svg'
+                        src='/img/logo.png'
                         width={300}
                         height={400}
                         alt='Imagen logotipo'
